@@ -2,7 +2,7 @@
 
 **Name:** Michael Onyekachi Ejere
 **Student ID:** 22443926
-**Repository:** https://github.com/ejeremichael13/dcit201-assignment1-java-22443926-
+**Repository:** https://github.com/ejeremichael13/dcit201-assignment1-java--22443926-
 
 ## How to run
 Open a terminal in the question's folder, run `javac *.java`, then:
